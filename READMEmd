@@ -1,0 +1,13 @@
+# Kelab Robotik ( Javascript + HTML )
+
+Kelab robotik mempunyai :
+- utama
+- daftar ahli
+- senarai ahli
+- projek robotik
+
+## cara guna
+
+1. Buka fail daftarahli.html
+2. masukkan nama dan daftar
+3. klik "submit" untuk daftar
